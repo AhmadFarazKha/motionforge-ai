@@ -1,0 +1,101 @@
+{
+  "project": "Lanterns over the Indus (original fictional short)",
+  "shots": 7,
+  "total_duration_s": 39.0,
+  "keyframes": 46,
+  "mean_smoothness_score": 92.2,
+  "flagged_shots": [
+    "S05"
+  ],
+  "compile_runtime_ms": 2.23,
+  "moves_used": [
+    "crane_up",
+    "dolly_in",
+    "orbit_left",
+    "push_orbit_right",
+    "reveal_crane",
+    "tracking_right",
+    "whip_pan_right"
+  ],
+  "per_shot": [
+    {
+      "id": "S01",
+      "move": "reveal_crane",
+      "duration_s": 6.0,
+      "lens_mm": 24.0,
+      "smoothness": 89.0,
+      "peak_angular_velocity_deg_s": 7.55,
+      "peak_jerk_deg_s3": 38.67,
+      "flags": []
+    },
+    {
+      "id": "S02",
+      "move": "dolly_in",
+      "duration_s": 5.0,
+      "lens_mm": 50.0,
+      "smoothness": 100.0,
+      "peak_angular_velocity_deg_s": 0.0,
+      "peak_jerk_deg_s3": 0.0,
+      "flags": []
+    },
+    {
+      "id": "S03",
+      "move": "tracking_right",
+      "duration_s": 6.0,
+      "lens_mm": 35.0,
+      "smoothness": 96.1,
+      "peak_angular_velocity_deg_s": 3.28,
+      "peak_jerk_deg_s3": 11.11,
+      "flags": []
+    },
+    {
+      "id": "S04",
+      "move": "orbit_left",
+      "duration_s": 7.0,
+      "lens_mm": 40.0,
+      "smoothness": 86.2,
+      "peak_angular_velocity_deg_s": 9.2,
+      "peak_jerk_deg_s3": 52.34,
+      "flags": []
+    },
+    {
+      "id": "S05",
+      "move": "whip_pan_right",
+      "duration_s": 2.0,
+      "lens_mm": 28.0,
+      "smoothness": 79.4,
+      "peak_angular_velocity_deg_s": 82.88,
+      "peak_jerk_deg_s3": 0.0,
+      "flags": [
+        "whip-pan: peak pan velocity 82.9 deg/s > 45 \u2014 intentional only as a transition"
+      ]
+    },
+    {
+      "id": "S06",
+      "move": "crane_up",
+      "duration_s": 8.0,
+      "lens_mm": 21.0,
+      "smoothness": 98.1,
+      "peak_angular_velocity_deg_s": 1.98,
+      "peak_jerk_deg_s3": 5.0,
+      "flags": []
+    },
+    {
+      "id": "S07",
+      "move": "push_orbit_right",
+      "duration_s": 5.0,
+      "lens_mm": 35.0,
+      "smoothness": 96.9,
+      "peak_angular_velocity_deg_s": 4.81,
+      "peak_jerk_deg_s3": 1.54,
+      "flags": []
+    }
+  ],
+  "manifests": [
+    "wan22_manifest.json",
+    "ltx_comfyui_manifest.json",
+    "hosted_t2v_manifest.json",
+    "ffmpeg_zoompan_manifest.json"
+  ],
+  "runtime_dependencies": 0
+}

@@ -1,0 +1,813 @@
+{
+  "project": "Lanterns over the Indus (original fictional short)",
+  "compiled_by": "MotionForge AI 1.0.0",
+  "honest_scope": "MotionForge plans/compiles camera motion and emits job manifests. A GPU/hosted backend renders footage; no footage is fabricated here.",
+  "shot_count": 7,
+  "total_duration_s": 39.0,
+  "keyframe_count": 46,
+  "mean_smoothness_score": 92.2,
+  "flagged_shots": [
+    "S05"
+  ],
+  "compile_runtime_ms": 2.24,
+  "shots": [
+    {
+      "id": "S01",
+      "scene_intent": "Dawn mist over a wide river, a lone boatman lights the first lantern",
+      "subject": "the boatman",
+      "move": "reveal_crane",
+      "move_language": "crane-up reveal pulling back from the subject",
+      "duration_s": 6.0,
+      "timeline_start_s": 0.0,
+      "timeline_end_s": 6.0,
+      "lens_mm": 24.0,
+      "easing": "ease_in_out_cubic",
+      "travel": {
+        "pan": 12.0,
+        "tilt": -10.0,
+        "dolly": -1.2,
+        "roll": 0.0,
+        "focal": 0.85,
+        "lateral": 0.0,
+        "height": 2.8
+      },
+      "keyframes": [
+        {
+          "t_s": 0.0,
+          "pan_deg": 0.0,
+          "tilt_deg": -0.0,
+          "dolly_m": -0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 24.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 1.0,
+          "pan_deg": 0.2222,
+          "tilt_deg": -0.1852,
+          "dolly_m": -0.0222,
+          "roll_deg": 0.0,
+          "focal_mm": 23.9333,
+          "lateral_m": 0.0,
+          "height_m": 0.0519
+        },
+        {
+          "t_s": 2.0,
+          "pan_deg": 1.7778,
+          "tilt_deg": -1.4815,
+          "dolly_m": -0.1778,
+          "roll_deg": 0.0,
+          "focal_mm": 23.4667,
+          "lateral_m": 0.0,
+          "height_m": 0.4148
+        },
+        {
+          "t_s": 3.0,
+          "pan_deg": 6.0,
+          "tilt_deg": -5.0,
+          "dolly_m": -0.6,
+          "roll_deg": 0.0,
+          "focal_mm": 22.2,
+          "lateral_m": 0.0,
+          "height_m": 1.4
+        },
+        {
+          "t_s": 4.0,
+          "pan_deg": 10.2222,
+          "tilt_deg": -8.5185,
+          "dolly_m": -1.0222,
+          "roll_deg": 0.0,
+          "focal_mm": 20.9333,
+          "lateral_m": 0.0,
+          "height_m": 2.3852
+        },
+        {
+          "t_s": 5.0,
+          "pan_deg": 11.7778,
+          "tilt_deg": -9.8148,
+          "dolly_m": -1.1778,
+          "roll_deg": 0.0,
+          "focal_mm": 20.4667,
+          "lateral_m": 0.0,
+          "height_m": 2.7481
+        },
+        {
+          "t_s": 6.0,
+          "pan_deg": 12.0,
+          "tilt_deg": -10.0,
+          "dolly_m": -1.2,
+          "roll_deg": 0.0,
+          "focal_mm": 20.4,
+          "lateral_m": 0.0,
+          "height_m": 2.8
+        }
+      ],
+      "tracking": {
+        "subject": "the boatman",
+        "keep_subject_in": "centre third",
+        "headroom_fraction": 0.12,
+        "horizontal_fov_deg": 73.7,
+        "max_subject_drift_fraction": 0.135,
+        "focus": "continuous subject tracking",
+        "min_subject_frame_height_fraction": 0.15,
+        "note": "Constraints are compiled intent for the render backend, not a guarantee any model honours them exactly."
+      },
+      "qc": {
+        "shot_id": "S01",
+        "move": "reveal_crane",
+        "duration_s": 6.0,
+        "peak_angular_velocity_deg_s": 7.55,
+        "peak_pan_velocity_deg_s": 5.8,
+        "peak_dolly_velocity_m_s": 0.58,
+        "peak_acceleration_deg_s2": 3.87,
+        "peak_jerk_deg_s3": 38.67,
+        "direction_reversals": 0,
+        "smoothness_score": 89.0,
+        "grade": "cinematic",
+        "flags": []
+      },
+      "camera_prompt": "Dawn mist over a wide river, a lone boatman lights the first lantern. Camera: crane-up reveal pulling back from the subject over 6 seconds. 24mm lens. pan right 12 degrees with ease in out cubic easing. pull back 1.2 metres. focal length 24mm to 20mm. keep the boatman framed in the centre third, stable horizon, no jitter, cinematic motion."
+    },
+    {
+      "id": "S02",
+      "scene_intent": "Close on weathered hands striking a match beside a paper lantern",
+      "subject": "the hands and lantern",
+      "move": "dolly_in",
+      "move_language": "smooth dolly-in toward the subject",
+      "duration_s": 5.0,
+      "timeline_start_s": 6.0,
+      "timeline_end_s": 11.0,
+      "lens_mm": 50.0,
+      "easing": "smoothstep",
+      "travel": {
+        "pan": 0.0,
+        "tilt": 0.0,
+        "dolly": 2.4,
+        "roll": 0.0,
+        "focal": 1.0,
+        "lateral": 0.0,
+        "height": 0.0
+      },
+      "keyframes": [
+        {
+          "t_s": 0.0,
+          "pan_deg": 0.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 50.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 1.0,
+          "pan_deg": 0.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.2496,
+          "roll_deg": 0.0,
+          "focal_mm": 50.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 2.0,
+          "pan_deg": 0.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.8448,
+          "roll_deg": 0.0,
+          "focal_mm": 50.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 3.0,
+          "pan_deg": 0.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 1.5552,
+          "roll_deg": 0.0,
+          "focal_mm": 50.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 4.0,
+          "pan_deg": 0.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 2.1504,
+          "roll_deg": 0.0,
+          "focal_mm": 50.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 5.0,
+          "pan_deg": 0.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 2.4,
+          "roll_deg": 0.0,
+          "focal_mm": 50.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        }
+      ],
+      "tracking": {
+        "subject": "the hands and lantern",
+        "keep_subject_in": "centre third",
+        "headroom_fraction": 0.12,
+        "horizontal_fov_deg": 39.6,
+        "max_subject_drift_fraction": 0.18,
+        "focus": "locked on subject, rack only on intent change",
+        "min_subject_frame_height_fraction": 0.25,
+        "note": "Constraints are compiled intent for the render backend, not a guarantee any model honours them exactly."
+      },
+      "qc": {
+        "shot_id": "S02",
+        "move": "dolly_in",
+        "duration_s": 5.0,
+        "peak_angular_velocity_deg_s": 0.0,
+        "peak_pan_velocity_deg_s": 0.0,
+        "peak_dolly_velocity_m_s": 0.72,
+        "peak_acceleration_deg_s2": 0.0,
+        "peak_jerk_deg_s3": 0.0,
+        "direction_reversals": 0,
+        "smoothness_score": 100.0,
+        "grade": "cinematic",
+        "flags": []
+      },
+      "camera_prompt": "Close on weathered hands striking a match beside a paper lantern. Camera: smooth dolly-in toward the subject over 5 seconds. 50mm lens. push in 2.4 metres. keep the hands and lantern framed in the centre third, stable horizon, no jitter, cinematic motion."
+    },
+    {
+      "id": "S03",
+      "scene_intent": "A young courier runs along the embankment carrying a sealed letter",
+      "subject": "the courier",
+      "move": "tracking_right",
+      "move_language": "lateral tracking shot moving right alongside the subject",
+      "duration_s": 6.0,
+      "timeline_start_s": 11.0,
+      "timeline_end_s": 17.0,
+      "lens_mm": 35.0,
+      "easing": "ease_in_out",
+      "travel": {
+        "pan": 10.0,
+        "tilt": 0.0,
+        "dolly": 0.0,
+        "roll": 0.0,
+        "focal": 1.0,
+        "lateral": 3.0,
+        "height": 0.0
+      },
+      "keyframes": [
+        {
+          "t_s": 0.0,
+          "pan_deg": 0.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 35.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 1.0,
+          "pan_deg": 0.5556,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 35.0,
+          "lateral_m": 0.1667,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 2.0,
+          "pan_deg": 2.2222,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 35.0,
+          "lateral_m": 0.6667,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 3.0,
+          "pan_deg": 5.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 35.0,
+          "lateral_m": 1.5,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 4.0,
+          "pan_deg": 7.7778,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 35.0,
+          "lateral_m": 2.3333,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 5.0,
+          "pan_deg": 9.4444,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 35.0,
+          "lateral_m": 2.8333,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 6.0,
+          "pan_deg": 10.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 35.0,
+          "lateral_m": 3.0,
+          "height_m": 0.0
+        }
+      ],
+      "tracking": {
+        "subject": "the courier",
+        "keep_subject_in": "leading third",
+        "headroom_fraction": 0.12,
+        "horizontal_fov_deg": 54.4,
+        "max_subject_drift_fraction": 0.09,
+        "focus": "continuous subject tracking",
+        "min_subject_frame_height_fraction": 0.15,
+        "note": "Constraints are compiled intent for the render backend, not a guarantee any model honours them exactly."
+      },
+      "qc": {
+        "shot_id": "S03",
+        "move": "tracking_right",
+        "duration_s": 6.0,
+        "peak_angular_velocity_deg_s": 3.28,
+        "peak_pan_velocity_deg_s": 3.28,
+        "peak_dolly_velocity_m_s": 0.0,
+        "peak_acceleration_deg_s2": 1.11,
+        "peak_jerk_deg_s3": 11.11,
+        "direction_reversals": 0,
+        "smoothness_score": 96.1,
+        "grade": "cinematic",
+        "flags": []
+      },
+      "camera_prompt": "A young courier runs along the embankment carrying a sealed letter. Camera: lateral tracking shot moving right alongside the subject over 6 seconds. 35mm lens. pan right 10 degrees with ease in out easing. keep the courier framed in the leading third, stable horizon, no jitter, cinematic motion."
+    },
+    {
+      "id": "S04",
+      "scene_intent": "An elder watches from a doorway as lanterns multiply across the water",
+      "subject": "the elder",
+      "move": "orbit_left",
+      "move_language": "slow orbital arc to the left around the subject",
+      "duration_s": 7.0,
+      "timeline_start_s": 17.0,
+      "timeline_end_s": 24.0,
+      "lens_mm": 40.0,
+      "easing": "ease_in_out_cubic",
+      "travel": {
+        "pan": -22.0,
+        "tilt": 2.0,
+        "dolly": 0.4,
+        "roll": 0.0,
+        "focal": 1.0,
+        "lateral": -2.6,
+        "height": 0.0
+      },
+      "keyframes": [
+        {
+          "t_s": 0.0,
+          "pan_deg": -0.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 40.0,
+          "lateral_m": -0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 1.0,
+          "pan_deg": -0.2566,
+          "tilt_deg": 0.0233,
+          "dolly_m": 0.0047,
+          "roll_deg": 0.0,
+          "focal_mm": 40.0,
+          "lateral_m": -0.0303,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 2.0,
+          "pan_deg": -2.0525,
+          "tilt_deg": 0.1866,
+          "dolly_m": 0.0373,
+          "roll_deg": 0.0,
+          "focal_mm": 40.0,
+          "lateral_m": -0.2426,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 3.0,
+          "pan_deg": -6.9271,
+          "tilt_deg": 0.6297,
+          "dolly_m": 0.1259,
+          "roll_deg": 0.0,
+          "focal_mm": 40.0,
+          "lateral_m": -0.8187,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 4.0,
+          "pan_deg": -15.0729,
+          "tilt_deg": 1.3703,
+          "dolly_m": 0.2741,
+          "roll_deg": 0.0,
+          "focal_mm": 40.0,
+          "lateral_m": -1.7813,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 5.0,
+          "pan_deg": -19.9475,
+          "tilt_deg": 1.8134,
+          "dolly_m": 0.3627,
+          "roll_deg": 0.0,
+          "focal_mm": 40.0,
+          "lateral_m": -2.3574,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 6.0,
+          "pan_deg": -21.7434,
+          "tilt_deg": 1.9767,
+          "dolly_m": 0.3953,
+          "roll_deg": 0.0,
+          "focal_mm": 40.0,
+          "lateral_m": -2.5697,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 7.0,
+          "pan_deg": -22.0,
+          "tilt_deg": 2.0,
+          "dolly_m": 0.4,
+          "roll_deg": 0.0,
+          "focal_mm": 40.0,
+          "lateral_m": -2.6,
+          "height_m": 0.0
+        }
+      ],
+      "tracking": {
+        "subject": "the elder",
+        "keep_subject_in": "centre third",
+        "headroom_fraction": 0.12,
+        "horizontal_fov_deg": 48.5,
+        "max_subject_drift_fraction": 0.18,
+        "focus": "locked on subject, rack only on intent change",
+        "min_subject_frame_height_fraction": 0.15,
+        "note": "Constraints are compiled intent for the render backend, not a guarantee any model honours them exactly."
+      },
+      "qc": {
+        "shot_id": "S04",
+        "move": "orbit_left",
+        "duration_s": 7.0,
+        "peak_angular_velocity_deg_s": 9.2,
+        "peak_pan_velocity_deg_s": 9.16,
+        "peak_dolly_velocity_m_s": 0.17,
+        "peak_acceleration_deg_s2": 5.23,
+        "peak_jerk_deg_s3": 52.34,
+        "direction_reversals": 0,
+        "smoothness_score": 86.2,
+        "grade": "cinematic",
+        "flags": []
+      },
+      "camera_prompt": "An elder watches from a doorway as lanterns multiply across the water. Camera: slow orbital arc to the left around the subject over 7 seconds. 40mm lens. pan left 22 degrees with ease in out cubic easing. push in 0.4 metres. keep the elder framed in the centre third, stable horizon, no jitter, cinematic motion."
+    },
+    {
+      "id": "S05",
+      "scene_intent": "A gust snaps every flame sideways, the letter tears free into the wind",
+      "subject": "the letter",
+      "move": "whip_pan_right",
+      "move_language": "fast whip pan right",
+      "duration_s": 2.0,
+      "timeline_start_s": 24.0,
+      "timeline_end_s": 26.0,
+      "lens_mm": 28.0,
+      "easing": "ease_out",
+      "travel": {
+        "pan": 85.0,
+        "tilt": 0.0,
+        "dolly": 0.0,
+        "roll": 0.0,
+        "focal": 1.0,
+        "lateral": 0.0,
+        "height": 0.0
+      },
+      "keyframes": [
+        {
+          "t_s": 0.0,
+          "pan_deg": 0.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 28.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 1.0,
+          "pan_deg": 63.75,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 28.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 2.0,
+          "pan_deg": 85.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 28.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        }
+      ],
+      "tracking": {
+        "subject": "the letter",
+        "keep_subject_in": "leading third",
+        "headroom_fraction": 0.12,
+        "horizontal_fov_deg": 65.5,
+        "max_subject_drift_fraction": 0.09,
+        "focus": "continuous subject tracking",
+        "min_subject_frame_height_fraction": 0.15,
+        "note": "Constraints are compiled intent for the render backend, not a guarantee any model honours them exactly."
+      },
+      "qc": {
+        "shot_id": "S05",
+        "move": "whip_pan_right",
+        "duration_s": 2.0,
+        "peak_angular_velocity_deg_s": 82.88,
+        "peak_pan_velocity_deg_s": 82.88,
+        "peak_dolly_velocity_m_s": 0.0,
+        "peak_acceleration_deg_s2": 42.5,
+        "peak_jerk_deg_s3": 0.0,
+        "direction_reversals": 0,
+        "smoothness_score": 79.4,
+        "grade": "smooth",
+        "flags": [
+          "whip-pan: peak pan velocity 82.9 deg/s > 45 \u2014 intentional only as a transition"
+        ]
+      },
+      "camera_prompt": "A gust snaps every flame sideways, the letter tears free into the wind. Camera: fast whip pan right over 2 seconds. 28mm lens. pan right 85 degrees with ease out easing. keep the letter framed in the leading third, stable horizon, no jitter, cinematic motion."
+    },
+    {
+      "id": "S06",
+      "scene_intent": "Hundreds of lanterns drift downstream under a violet dusk sky",
+      "subject": "the lantern fleet",
+      "move": "crane_up",
+      "move_language": "rising crane shot",
+      "duration_s": 8.0,
+      "timeline_start_s": 26.0,
+      "timeline_end_s": 34.0,
+      "lens_mm": 21.0,
+      "easing": "ease_in_out",
+      "travel": {
+        "pan": 0.0,
+        "tilt": -8.0,
+        "dolly": -0.6,
+        "roll": 0.0,
+        "focal": 1.0,
+        "lateral": 0.0,
+        "height": 2.2
+      },
+      "keyframes": [
+        {
+          "t_s": 0.0,
+          "pan_deg": 0.0,
+          "tilt_deg": -0.0,
+          "dolly_m": -0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 21.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 1.0,
+          "pan_deg": 0.0,
+          "tilt_deg": -0.25,
+          "dolly_m": -0.0187,
+          "roll_deg": 0.0,
+          "focal_mm": 21.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0688
+        },
+        {
+          "t_s": 2.0,
+          "pan_deg": 0.0,
+          "tilt_deg": -1.0,
+          "dolly_m": -0.075,
+          "roll_deg": 0.0,
+          "focal_mm": 21.0,
+          "lateral_m": 0.0,
+          "height_m": 0.275
+        },
+        {
+          "t_s": 3.0,
+          "pan_deg": 0.0,
+          "tilt_deg": -2.25,
+          "dolly_m": -0.1687,
+          "roll_deg": 0.0,
+          "focal_mm": 21.0,
+          "lateral_m": 0.0,
+          "height_m": 0.6188
+        },
+        {
+          "t_s": 4.0,
+          "pan_deg": 0.0,
+          "tilt_deg": -4.0,
+          "dolly_m": -0.3,
+          "roll_deg": 0.0,
+          "focal_mm": 21.0,
+          "lateral_m": 0.0,
+          "height_m": 1.1
+        },
+        {
+          "t_s": 5.0,
+          "pan_deg": 0.0,
+          "tilt_deg": -5.75,
+          "dolly_m": -0.4312,
+          "roll_deg": 0.0,
+          "focal_mm": 21.0,
+          "lateral_m": 0.0,
+          "height_m": 1.5813
+        },
+        {
+          "t_s": 6.0,
+          "pan_deg": 0.0,
+          "tilt_deg": -7.0,
+          "dolly_m": -0.525,
+          "roll_deg": 0.0,
+          "focal_mm": 21.0,
+          "lateral_m": 0.0,
+          "height_m": 1.925
+        },
+        {
+          "t_s": 7.0,
+          "pan_deg": 0.0,
+          "tilt_deg": -7.75,
+          "dolly_m": -0.5812,
+          "roll_deg": 0.0,
+          "focal_mm": 21.0,
+          "lateral_m": 0.0,
+          "height_m": 2.1313
+        },
+        {
+          "t_s": 8.0,
+          "pan_deg": 0.0,
+          "tilt_deg": -8.0,
+          "dolly_m": -0.6,
+          "roll_deg": 0.0,
+          "focal_mm": 21.0,
+          "lateral_m": 0.0,
+          "height_m": 2.2
+        }
+      ],
+      "tracking": {
+        "subject": "the lantern fleet",
+        "keep_subject_in": "centre third",
+        "headroom_fraction": 0.12,
+        "horizontal_fov_deg": 81.2,
+        "max_subject_drift_fraction": 0.135,
+        "focus": "continuous subject tracking",
+        "min_subject_frame_height_fraction": 0.15,
+        "note": "Constraints are compiled intent for the render backend, not a guarantee any model honours them exactly."
+      },
+      "qc": {
+        "shot_id": "S06",
+        "move": "crane_up",
+        "duration_s": 8.0,
+        "peak_angular_velocity_deg_s": 1.98,
+        "peak_pan_velocity_deg_s": 0.0,
+        "peak_dolly_velocity_m_s": 0.15,
+        "peak_acceleration_deg_s2": 0.5,
+        "peak_jerk_deg_s3": 5.0,
+        "direction_reversals": 0,
+        "smoothness_score": 98.1,
+        "grade": "cinematic",
+        "flags": []
+      },
+      "camera_prompt": "Hundreds of lanterns drift downstream under a violet dusk sky. Camera: rising crane shot over 8 seconds. 21mm lens. pull back 0.6 metres. keep the lantern fleet framed in the centre third, stable horizon, no jitter, cinematic motion."
+    },
+    {
+      "id": "S07",
+      "scene_intent": "The courier reaches the far bank and raises the recovered letter",
+      "subject": "the courier",
+      "move": "push_orbit_right",
+      "move_language": "push-in while arcing right around the subject",
+      "duration_s": 5.0,
+      "timeline_start_s": 34.0,
+      "timeline_end_s": 39.0,
+      "lens_mm": 35.0,
+      "easing": "smoothstep",
+      "travel": {
+        "pan": 16.0,
+        "tilt": 1.0,
+        "dolly": 1.6,
+        "roll": 0.0,
+        "focal": 1.15,
+        "lateral": 1.8,
+        "height": 0.2
+      },
+      "keyframes": [
+        {
+          "t_s": 0.0,
+          "pan_deg": 0.0,
+          "tilt_deg": 0.0,
+          "dolly_m": 0.0,
+          "roll_deg": 0.0,
+          "focal_mm": 35.0,
+          "lateral_m": 0.0,
+          "height_m": 0.0
+        },
+        {
+          "t_s": 1.0,
+          "pan_deg": 1.664,
+          "tilt_deg": 0.104,
+          "dolly_m": 0.1664,
+          "roll_deg": 0.0,
+          "focal_mm": 35.546,
+          "lateral_m": 0.1872,
+          "height_m": 0.0208
+        },
+        {
+          "t_s": 2.0,
+          "pan_deg": 5.632,
+          "tilt_deg": 0.352,
+          "dolly_m": 0.5632,
+          "roll_deg": 0.0,
+          "focal_mm": 36.848,
+          "lateral_m": 0.6336,
+          "height_m": 0.0704
+        },
+        {
+          "t_s": 3.0,
+          "pan_deg": 10.368,
+          "tilt_deg": 0.648,
+          "dolly_m": 1.0368,
+          "roll_deg": 0.0,
+          "focal_mm": 38.402,
+          "lateral_m": 1.1664,
+          "height_m": 0.1296
+        },
+        {
+          "t_s": 4.0,
+          "pan_deg": 14.336,
+          "tilt_deg": 0.896,
+          "dolly_m": 1.4336,
+          "roll_deg": 0.0,
+          "focal_mm": 39.704,
+          "lateral_m": 1.6128,
+          "height_m": 0.1792
+        },
+        {
+          "t_s": 5.0,
+          "pan_deg": 16.0,
+          "tilt_deg": 1.0,
+          "dolly_m": 1.6,
+          "roll_deg": 0.0,
+          "focal_mm": 40.25,
+          "lateral_m": 1.8,
+          "height_m": 0.2
+        }
+      ],
+      "tracking": {
+        "subject": "the courier",
+        "keep_subject_in": "centre third",
+        "headroom_fraction": 0.12,
+        "horizontal_fov_deg": 54.4,
+        "max_subject_drift_fraction": 0.135,
+        "focus": "continuous subject tracking",
+        "min_subject_frame_height_fraction": 0.15,
+        "note": "Constraints are compiled intent for the render backend, not a guarantee any model honours them exactly."
+      },
+      "qc": {
+        "shot_id": "S07",
+        "move": "push_orbit_right",
+        "duration_s": 5.0,
+        "peak_angular_velocity_deg_s": 4.81,
+        "peak_pan_velocity_deg_s": 4.8,
+        "peak_dolly_velocity_m_s": 0.48,
+        "peak_acceleration_deg_s2": 3.69,
+        "peak_jerk_deg_s3": 1.54,
+        "direction_reversals": 0,
+        "smoothness_score": 96.9,
+        "grade": "cinematic",
+        "flags": []
+      },
+      "camera_prompt": "The courier reaches the far bank and raises the recovered letter. Camera: push-in while arcing right around the subject over 5 seconds. 35mm lens. pan right 16 degrees with smoothstep easing. push in 1.6 metres. focal length 35mm to 40mm. keep the courier framed in the centre third, stable horizon, no jitter, cinematic motion."
+    }
+  ]
+}

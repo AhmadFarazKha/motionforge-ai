@@ -1,0 +1,161 @@
+{
+  "backend": "ffmpeg-zoompan-preview",
+  "project": "Lanterns over the Indus (original fictional short)",
+  "input_still": "reference_still.png",
+  "jobs": [
+    {
+      "shot_id": "S01",
+      "move": "reveal_crane",
+      "command": [
+        "ffmpeg",
+        "-y",
+        "-loop",
+        "1",
+        "-i",
+        "reference_still.png",
+        "-vf",
+        "zoompan=z='1.296+(-0.296)*on/144':x='iw/2-(iw/zoom/2)+(256)*on/144':y='ih/2-(ih/zoom/2)':d=144:s=1280x720:fps=24",
+        "-t",
+        "6",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "preview_S01.mp4"
+      ],
+      "preview_only": "zoompan approximates zoom/pan framing on a still; it is not dolly/orbit/parallax and not final footage."
+    },
+    {
+      "shot_id": "S02",
+      "move": "dolly_in",
+      "command": [
+        "ffmpeg",
+        "-y",
+        "-loop",
+        "1",
+        "-i",
+        "reference_still.png",
+        "-vf",
+        "zoompan=z='1.000+(0.288)*on/120':x='iw/2-(iw/zoom/2)+(0)*on/120':y='ih/2-(ih/zoom/2)':d=120:s=1280x720:fps=24",
+        "-t",
+        "5",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "preview_S02.mp4"
+      ],
+      "preview_only": "zoompan approximates zoom/pan framing on a still; it is not dolly/orbit/parallax and not final footage."
+    },
+    {
+      "shot_id": "S03",
+      "move": "tracking_right",
+      "command": [
+        "ffmpeg",
+        "-y",
+        "-loop",
+        "1",
+        "-i",
+        "reference_still.png",
+        "-vf",
+        "zoompan=z='1.000+(0.000)*on/144':x='iw/2-(iw/zoom/2)+(213)*on/144':y='ih/2-(ih/zoom/2)':d=144:s=1280x720:fps=24",
+        "-t",
+        "6",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "preview_S03.mp4"
+      ],
+      "preview_only": "zoompan approximates zoom/pan framing on a still; it is not dolly/orbit/parallax and not final footage."
+    },
+    {
+      "shot_id": "S04",
+      "move": "orbit_left",
+      "command": [
+        "ffmpeg",
+        "-y",
+        "-loop",
+        "1",
+        "-i",
+        "reference_still.png",
+        "-vf",
+        "zoompan=z='1.000+(0.048)*on/168':x='iw/2-(iw/zoom/2)+(-469)*on/168':y='ih/2-(ih/zoom/2)':d=168:s=1280x720:fps=24",
+        "-t",
+        "7",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "preview_S04.mp4"
+      ],
+      "preview_only": "zoompan approximates zoom/pan framing on a still; it is not dolly/orbit/parallax and not final footage."
+    },
+    {
+      "shot_id": "S05",
+      "move": "whip_pan_right",
+      "command": [
+        "ffmpeg",
+        "-y",
+        "-loop",
+        "1",
+        "-i",
+        "reference_still.png",
+        "-vf",
+        "zoompan=z='1.000+(0.000)*on/48':x='iw/2-(iw/zoom/2)+(1813)*on/48':y='ih/2-(ih/zoom/2)':d=48:s=1280x720:fps=24",
+        "-t",
+        "2",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "preview_S05.mp4"
+      ],
+      "preview_only": "zoompan approximates zoom/pan framing on a still; it is not dolly/orbit/parallax and not final footage."
+    },
+    {
+      "shot_id": "S06",
+      "move": "crane_up",
+      "command": [
+        "ffmpeg",
+        "-y",
+        "-loop",
+        "1",
+        "-i",
+        "reference_still.png",
+        "-vf",
+        "zoompan=z='1.060+(-0.060)*on/192':x='iw/2-(iw/zoom/2)+(0)*on/192':y='ih/2-(ih/zoom/2)':d=192:s=1280x720:fps=24",
+        "-t",
+        "8",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "preview_S06.mp4"
+      ],
+      "preview_only": "zoompan approximates zoom/pan framing on a still; it is not dolly/orbit/parallax and not final footage."
+    },
+    {
+      "shot_id": "S07",
+      "move": "push_orbit_right",
+      "command": [
+        "ffmpeg",
+        "-y",
+        "-loop",
+        "1",
+        "-i",
+        "reference_still.png",
+        "-vf",
+        "zoompan=z='1.000+(0.342)*on/120':x='iw/2-(iw/zoom/2)+(341)*on/120':y='ih/2-(ih/zoom/2)':d=120:s=1280x720:fps=24",
+        "-t",
+        "5",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "preview_S07.mp4"
+      ],
+      "preview_only": "zoompan approximates zoom/pan framing on a still; it is not dolly/orbit/parallax and not final footage."
+    }
+  ]
+}

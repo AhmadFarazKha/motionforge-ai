@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motionforge-ai"
+version = "1.0.0"
+description = "Camera-choreography compiler for AI video: shot-list JSON to per-second pan/tilt/dolly/roll/focal keyframes with easing, subject-tracking constraints, motion-smoothness QC, and Wan 2.2 / LTX-ComfyUI / hosted text-to-video / ffmpeg zoompan job manifests."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = [
+    "ai-video",
+    "generative-ai",
+    "camera-motion",
+    "wan2.2",
+    "ltx-video",
+    "comfyui",
+    "text-to-video",
+    "cinematography",
+    "python",
+]
+# The compiler itself has zero runtime dependencies (pure stdlib).
+dependencies = []
+
+[project.optional-dependencies]
+demo = ["Pillow>=10"]
+
+[project.scripts]
+motionforge = "motionforge.cli:main"
+
+[tool.setuptools]
+packages = ["motionforge"]
